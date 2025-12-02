@@ -1,4 +1,3 @@
-
 <meta charset="UTF-8">
 <script>
   // NOMES DOS INTEGRANTES DA EQUIPE:
@@ -11,14 +10,19 @@
   de uma colônia inicialmente com 47 bactérias.
 */
 
+  // Função (básica)
+  function populacao(n, t) {
+    return Math.round(n * Math.pow(4, t / 3));
+  }
 
-// Função
+  // Aplicação (dois meses ~ 60 dias)
+  const inicial = 47;
+  const dias = 60;
+  const resultado = populacao(inicial, dias);
 
-
-// Aplicação
-
-
-// Mostra resultado
-
-
+  // Mostra resultado (simples)
+  document.addEventListener('DOMContentLoaded', () => {
+    document.body.textContent = `População após ${dias} dias: ${resultado}`;
+    console.log('População após', dias, 'dias =', resultado);
+  });
 </script>

@@ -1,4 +1,3 @@
-
 <meta charset="UTF-8">
 <script>
   // NOMES DOS INTEGRANTES DA EQUIPE:
@@ -15,21 +14,29 @@ g(x) = 3x^2 - 8x, se x <= 1,
 g(x) = -7x + 2, se x > 1.
 
 Em seguida, aplique essas funções nos seguintes casos: f(-8) e g(2).
-
-OBSERVAÇÃO: Caso não esteja entendendo a descrição das funções acima (sobretudo da função g(x)),
-dê uma olhada no arquivo "atividade_programacao-1info3.pdf" para maior clareza.
-
 */
 
+  // Função
+  function f(x) {
+    return -3 * x * x + 4 * x + 1;
+  }
 
-// Função
+  function g(x) {
+    if (x <= 1) {
+      return 3 * x * x - 8 * x;
+    } else {
+      return -7 * x + 2;
+    }
+  }
 
+  // Aplicação
+  const resultadoF = f(-8);
+  const resultadoG = g(2);
 
-// Aplicação
-
-
-
-// Mostra resultado
-
-  
+  // Mostra resultado
+  // Mostra resultado (simples)
+  document.addEventListener('DOMContentLoaded', () => {
+    document.body.textContent = `f(-8) = ${resultadoF} | g(2) = ${resultadoG}`;
+    console.log('f(-8) =', resultadoF, 'g(2) =', resultadoG);
+  });
 </script>
